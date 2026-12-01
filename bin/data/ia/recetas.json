@@ -1,0 +1,106 @@
+{
+  "indicadores": {
+    "anagrama": ["revuelto", "en desorden", "roto", "agitado"],
+    "resta": ["sin final", "pierde la cola", "oposición a sumar"],
+    "charada": ["unido a", "separado de", "reunir", "unír", "juntar"],
+    "doble": []
+  },
+  
+  "circulos": [
+    {
+      "circulo": "limbo",
+      "respuesta": "espera",
+      "lugar": "oscuridad; la masa pierde la esperanza y se vuelve gris",
+      "definiciones": ["aguardar", "paciencia", "perseverar", "quedarse"],
+      "recetas": [
+        {"mecanismo": "charada", "piezas": ["es", "pera"]},
+        {"mecanismo": "anagrama", "piezas": ["separe"]},
+        {"mecanismo": "resta", "piezas": ["esperar"]}
+      ]
+    },
+    {
+      "circulo": "lujuria",
+      "respuesta": "sostén",
+      "lugar": "un viento de tormenta que arrastra; alguien puede sostenerlo",
+      "definiciones": ["apoyo", "aguantá firme"],
+      "recetas": [
+        {"mecanismo": "charada", "piezas": ["sos", "ten"]},
+        {"mecanismo": "doble", "piezas": ["apoyo", "prenda íntima"]}
+      ]
+    },
+    {
+      "circulo": "gula",
+      "respuesta": "insistí",
+      "lugar": "barro que atrapa; cada esfuerzo despega un poco",
+      "definiciones": ["porfiá", "volvé a intentar"],
+      "recetas": [
+        {"mecanismo": "anagrama", "piezas": ["si sin ti"]},
+        {"mecanismo": "resta", "piezas": ["insistir"]}
+      ]
+    },
+    {
+      "circulo": "avaricia",
+      "respuesta": "peso",
+      "lugar": "pesos que ruedan en sentidos opuestos y chocan",
+      "definiciones": ["carga", "lo que hunde"],
+      "recetas": [
+        {"mecanismo": "anagrama", "piezas": ["pose"]},
+        {"mecanismo": "resta", "piezas": ["pesos"]},
+        {"mecanismo": "doble", "piezas": ["moneda", "carga"]}
+      ]
+    },
+    {
+      "circulo": "ira",
+      "respuesta": "cruzado",
+      "lugar": "los dos jugadores se cruzan los roles",
+      "definiciones": ["atravesado", "enojado"],
+      "recetas": [
+        {"mecanismo": "charada", "piezas": ["cruza", "do"]},
+        {"mecanismo": "resta", "piezas": ["cruzados"]},
+        {"mecanismo": "doble", "piezas": ["atravesado", "enojado"]}
+      ]
+    },
+    {
+      "circulo": "herejía",
+      "respuesta": "quema",
+      "lugar": "las paredes queman y tocarlas gasta el aceite de la antorcha",
+      "definiciones": ["arde", "abrasa"],
+      "recetas": [
+        {"mecanismo": "resta", "piezas": ["quemar"]},
+        {"mecanismo": "doble", "piezas": ["arde", "hoguera"]}
+      ]
+    },
+    {
+      "circulo": "violencia",
+      "respuesta": "resistí",
+      "lugar": "un río de sangre que arrastra en círculo",
+      "definiciones": ["aguantá", "no cedas"],
+      "recetas": [
+        {"mecanismo": "resta", "piezas": ["resistir"]}
+      ]
+    },
+    {
+      "circulo": "fraude",
+      "respuesta": "cargá",
+      "lugar": "serpientes que persiguen y se pegan al cuerpo",
+      "definiciones": ["llevá encima", "arrastrá"],
+      "recetas": [
+        {"mecanismo": "anagrama", "piezas": ["garca"]},
+        {"mecanismo": "resta", "piezas": ["cargar"]},
+        {"mecanismo": "doble", "piezas": ["llevá encima", "burlá"]}
+      ]
+    },
+    {
+      "circulo": "traición",
+      "respuesta": "soltá",
+      "lugar": "hielo sin roce y un viento que empuja hacia afuera",
+      "definiciones": ["dejá ir", "liberá"],
+      "recetas": [
+        {"mecanismo": "anagrama", "piezas": ["salto"]},
+        {"mecanismo": "anagrama", "piezas": ["Talos"]},
+        {"mecanismo": "resta", "piezas": ["soltar"]},
+        {"mecanismo": "doble", "piezas": ["liberá", "largá"]}
+      ]
+    }
+  ]
+}
